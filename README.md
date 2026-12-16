@@ -45,3 +45,8 @@ En la ventana de Dump de memoria se verificó que el búfer se iba llenando con 
 Después se imprime la línea en consola y se ejecuta add rbx, 8 para avanzar al siguiente elemento de 8 bytes del arreglo hasta que RCX llega a 0.
 
 Por último, se limpia EAX con xor eax, eax, se restaura la pila y el programa termina limpiamente con ret.
+
+--
+# Consola
+<img width="419" height="204" alt="captura consola" src="https://github.com/user-attachments/assets/cde6a27d-073f-4331-b7a2-907582cbf4ca" />
+
